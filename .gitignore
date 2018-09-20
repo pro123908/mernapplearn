@@ -1,3 +1,5 @@
 node_modules
 package-lock.json
 client/node_modules
+/config/keys_dev.js
+config.bat
